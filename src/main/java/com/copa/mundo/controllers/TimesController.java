@@ -58,10 +58,12 @@ public class TimesController {
         return ResponseEntity.created(location).body(t);
     }
 
-    @PutMapping("{id}")
-     public ResponseEntity<Void> update(@PathVariable long id,
-                                       @RequestBody TimesRequest times){
-        service.update(times, id);
-        return ResponseEntity.noContent().build();
-                                       }
+@PutMapping("{id}")
+public ResponseEntity<Void> update(@PathVariable Long id,
+                                   @RequestBody TimesRequest times) {
+    service.update(times, id);
+    return ResponseEntity.noContent().build();
+}
+
+
 }
